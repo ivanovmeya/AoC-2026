@@ -7,8 +7,8 @@ import pathlib
 
 DAY_DIR = pathlib.Path(__file__).parent
 
-EXAMPLE_PART1 = None
-EXAMPLE_PART2 = None
+PART1_EXPECTED = None
+PART2_EXPECTED = None
 
 
 def parse_data(puzzle_input: str):
@@ -35,11 +35,11 @@ if __name__ == "__main__":
     puzzle = (DAY_DIR / "input.txt").read_text().rstrip()
 
     if example:
-        run("example part1", part1, parse_data(example), EXAMPLE_PART1)
+        run("example part1", part1, parse_data(example), PART1_EXPECTED)
     if puzzle:
         run("input   part1", part1, parse_data(puzzle))
 
     # if example:
-    #     run("example part2", part2, parse_data(example), EXAMPLE_PART2)
+    #     run("example part2", part2, parse_data(example), PART2_EXPECTED)
     # if puzzle:
     #     run("input   part2", part2, parse_data(puzzle))
